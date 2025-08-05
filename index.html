@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Timer Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="header">
+            <div class="timer">⏰ Time Left: <span id="time">20</span> sec</div>
+            <div class="progress">Question <span id="current">1</span> of <span id="total">10</span></div>
+        </div>
+        <div class="question">Question will appear here</div>
+        <div class="options"></div>
+        <div class="navigation">
+            <button class="nav-btn" id="prevBtn">⬅️ Back</button>
+            <button class="nav-btn" id="nextBtn">➡️ Next</button>
+        </div>
+        <div class="result">🎉 Your Score: <span id="score">0</span></div>
+        <button class="restart-btn">🔁 Restart Quiz</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
